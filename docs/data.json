@@ -127953,6 +127953,1754 @@
       },
       "watchTrend": "Weakening",
       "recentNews": []
+    },
+    {
+      "id": "PPLPHARMA-2026-12-23",
+      "date": "2026-12-23",
+      "symbol": "PPLPHARMA",
+      "companyName": "Piramal Pharma Ltd.",
+      "sector": "Healthcare",
+      "closePrice": 271.09,
+      "projectedEntry": 276.4,
+      "buyZone": "273.6 - 279.2",
+      "stopLoss": 251.6,
+      "target": 317.73,
+      "target1": 317.73,
+      "target2": 342.52,
+      "riskReward": 1.67,
+      "target1Pct": 15.0,
+      "potentialPct": 23.9,
+      "resistance": 276.4,
+      "distToResistancePct": 1.96,
+      "triggerReadiness": 35,
+      "emaSpreadPct": 19.04,
+      "williamsR": -17.9,
+      "avgRejectionPct": 4.7,
+      "daysSinceLastTouch": 0,
+      "williamsRLabel": "Overbought",
+      "macdHist": 0.528,
+      "macdRising": false,
+      "emaConvergenceLabel": "Spread out - already trending",
+      "ret1mo": 16.6,
+      "ret3mo": 28.9,
+      "ret6mo": 61.3,
+      "volumeGapText": "Volume at 0.4x - needs 1.5x to confirm",
+      "estDaysToTrigger": 1,
+      "nearestSupport": 243.66,
+      "rvol": 0.43,
+      "ema20Level": 259.65,
+      "atrValue": 8.27,
+      "atrPct": 2.9903981941409685,
+      "adxValue": 38.5,
+      "adxLabel": "Strong trend",
+      "distFrom52wHighPct": 0.0,
+      "near52wLabel": "At ATH",
+      "near52wStars": 5,
+      "avgDailyValueCr": 140.8,
+      "closingRangePct": 11,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "estDays": 9,
+      "estDaysRange": "9-25",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 89,
+      "confidenceScore": 89,
+      "percentile": 100,
+      "rsRankAtSignal": 97,
+      "adxAtSignal": 38.5,
+      "volRatioAtSignal": 0.43,
+      "rawRank": 1,
+      "scoredCount": 106,
+      "gradeLabel": "A",
+      "setupType": "Base breakout setup",
+      "sectorStrong": true,
+      "breakoutHistory": {
+        "n": 14,
+        "winRate": 43,
+        "stopRate": 57,
+        "neitherRate": 0,
+        "avg5d": 0.5,
+        "avgWinMove": 6.2,
+        "avgStopMove": -4.2,
+        "medianWinMove": 5.2,
+        "bestWinMove": 11.7,
+        "worstStopMove": -5.6,
+        "fastestWinDays": 2,
+        "typicalWinDays": 2,
+        "slowestWinDays": 5,
+        "periodStart": "2025-08-14",
+        "periodEnd": "2026-12-23",
+        "stability": "Variable",
+        "winQ25": 4.4,
+        "winQ75": 6.6,
+        "recentEvents": [
+          {
+            "date": "2026-12-14",
+            "outcome": "win",
+            "movePct": 4.11
+          },
+          {
+            "date": "2026-12-09",
+            "outcome": "win",
+            "movePct": 6.91
+          },
+          {
+            "date": "2026-11-09",
+            "outcome": "stop",
+            "movePct": -3.26
+          },
+          {
+            "date": "2026-10-28",
+            "outcome": "stop",
+            "movePct": -3.08
+          },
+          {
+            "date": "2026-09-08",
+            "outcome": "stop",
+            "movePct": -4.2
+          },
+          {
+            "date": "2026-08-10",
+            "outcome": "stop",
+            "movePct": -5.43
+          }
+        ]
+      },
+      "rsRank": 97.0,
+      "summary": "A (89/100): trading 2.0% below its pivot Rs276.4 after a 16-day base. Volume 0.4x average (P15), RS Rank 97, weekly and daily trends aligned. About 23.9% upside to T2 at 1.67:1 risk-reward, target expected in ~9 trading days once it triggers.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 97 - market leader",
+          "points": 17.0,
+          "max": 17,
+          "key": "rsrank"
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 14.0,
+          "max": 14,
+          "key": "ema"
+        },
+        {
+          "label": "Weekly chart also trending up",
+          "points": 11.0,
+          "max": 11,
+          "key": "weekly"
+        },
+        {
+          "label": "At/near new 52w high (98%)",
+          "points": 11.0,
+          "max": 11,
+          "key": "prox52"
+        },
+        {
+          "label": "Steady buying: buying volume rising, money flowing in, trading above its average cost basis",
+          "points": 12.0,
+          "max": 12,
+          "key": "accum"
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 9.0,
+          "max": 9,
+          "key": "sector"
+        },
+        {
+          "label": "Each pullback held higher than the last",
+          "points": 8.0,
+          "max": 8,
+          "key": "hhhl"
+        },
+        {
+          "label": "No real tightening yet",
+          "points": 0.0,
+          "max": 6,
+          "key": "vcp"
+        },
+        {
+          "label": "RSI 65 in sweet spot",
+          "points": 4.0,
+          "max": 4,
+          "key": "rsi"
+        },
+        {
+          "label": "History: 14 breakouts past year - 43% reached +4% before -3%, 57% hit -3% first (averaged +6.2% when it worked, -4.2% when it stopped out)",
+          "points": 1.2,
+          "max": 8,
+          "key": "history"
+        },
+        {
+          "label": "Pattern: NR7",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 97 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly chart also trending up\nAt/near new 52w high (98%)\nSteady buying: buying volume rising, money flowing in, trading above its average cost basis\nSector among market leaders\nEach pullback held higher than the last\nRSI 65 in sweet spot\nHistory: 14 breakouts past year - 43% reached +4% before -3%, 57% hit -3% first (averaged +6.2% when it worked, -4.2% when it stopped out)\nPattern: NR7",
+      "watchUntil": "2027-01-01",
+      "triggerAbove": 276.4,
+      "invalidBelow": 251.6,
+      "status": "WATCH",
+      "marketMood": "Neutral",
+      "scoreChangeFromPrior": {
+        "priorScore": 87,
+        "priorDate": "2026-12-22",
+        "totalDelta": 2,
+        "factorDeltas": []
+      },
+      "watchTrend": "Unchanged",
+      "recentNews": [
+        {
+          "title": "Piramal Pharma (NSEI:PPLPHARMA) Stock Forecast & Analyst Predictions",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUotdHNuaFMxSnJ3THp6cTBQSnY5c09fVzdwX1dxODVfbzI4ckNoUEo3NHFBdHc5emJFc0FIcG9fdFJmYV9Vb3FCRDVnTkp6TEV3ZXlzaHFRbURaVk1iZ2F6bk9RZzJJNTN0cFlVNWNLX0Y3cTZqZ2g5TUhucG5ZeWp5SkF1TTdfMXZQZ29yQnE3V1puOWJ3elJzTFlZY28?oc=5",
+          "source": "Simply Wall St",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "MEESHO-2026-12-23",
+      "date": "2026-12-23",
+      "symbol": "MEESHO",
+      "companyName": "Meesho Ltd.",
+      "sector": "Consumer Services",
+      "closePrice": 269.1,
+      "projectedEntry": 278.45,
+      "buyZone": "275.7 - 281.2",
+      "stopLoss": 253.19,
+      "target": 329.91,
+      "target1": 329.91,
+      "target2": 360.78,
+      "riskReward": 2.04,
+      "target1Pct": 18.5,
+      "potentialPct": 29.6,
+      "resistance": 278.45,
+      "distToResistancePct": 3.47,
+      "triggerReadiness": 0,
+      "emaSpreadPct": 18.29,
+      "williamsR": -42.0,
+      "avgRejectionPct": 5.8,
+      "daysSinceLastTouch": 9,
+      "williamsRLabel": "Neutral",
+      "macdHist": -0.785,
+      "macdRising": true,
+      "emaConvergenceLabel": "Spread out - already trending",
+      "ret1mo": 6.6,
+      "ret3mo": 24.0,
+      "ret6mo": 39.9,
+      "volumeGapText": "Volume at 0.4x - needs 1.5x to confirm",
+      "estDaysToTrigger": 1,
+      "nearestSupport": 255.75,
+      "rvol": 0.42,
+      "ema20Level": 263.43,
+      "atrValue": 10.29,
+      "atrPct": 3.6958546041167106,
+      "adxValue": 32.2,
+      "adxLabel": "Strong trend",
+      "distFrom52wHighPct": 0.0,
+      "near52wLabel": "At ATH",
+      "near52wStars": 5,
+      "avgDailyValueCr": 719.1,
+      "closingRangePct": 94,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "estDays": 9,
+      "estDaysRange": "9-25",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 87,
+      "confidenceScore": 87,
+      "percentile": 99,
+      "rsRankAtSignal": 93,
+      "adxAtSignal": 32.2,
+      "volRatioAtSignal": 0.42,
+      "rawRank": 2,
+      "scoredCount": 106,
+      "gradeLabel": "A",
+      "setupType": "Base breakout setup",
+      "sectorStrong": true,
+      "breakoutHistory": {
+        "n": 9,
+        "winRate": 22,
+        "stopRate": 78,
+        "neitherRate": 0,
+        "avg5d": -2.6,
+        "avgWinMove": 4.6,
+        "avgStopMove": -5.4,
+        "medianWinMove": 4.6,
+        "bestWinMove": 4.9,
+        "worstStopMove": -10.4,
+        "fastestWinDays": 1,
+        "typicalWinDays": 2,
+        "slowestWinDays": 3,
+        "periodStart": "2025-12-10",
+        "periodEnd": "2026-12-23",
+        "stability": null,
+        "winQ25": null,
+        "winQ75": null,
+        "recentEvents": [
+          {
+            "date": "2026-11-11",
+            "outcome": "win",
+            "movePct": 4.37
+          },
+          {
+            "date": "2026-09-22",
+            "outcome": "stop",
+            "movePct": -3.85
+          },
+          {
+            "date": "2026-09-09",
+            "outcome": "stop",
+            "movePct": -4.19
+          },
+          {
+            "date": "2026-08-20",
+            "outcome": "stop",
+            "movePct": -3.82
+          },
+          {
+            "date": "2026-06-29",
+            "outcome": "stop",
+            "movePct": -4.07
+          },
+          {
+            "date": "2026-05-04",
+            "outcome": "stop",
+            "movePct": -7.69
+          }
+        ]
+      },
+      "rsRank": 93.0,
+      "summary": "A (87/100): trading 3.5% below its pivot Rs278.4 after a 30-day base. Volume 0.4x average (P38), RS Rank 93, weekly and daily trends aligned. About 29.6% upside to T2 at 2.04:1 risk-reward, target expected in ~9 trading days once it triggers.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 93 - market leader",
+          "points": 17.0,
+          "max": 17,
+          "key": "rsrank"
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 14.0,
+          "max": 14,
+          "key": "ema"
+        },
+        {
+          "label": "Weekly chart also trending up",
+          "points": 11.0,
+          "max": 11,
+          "key": "weekly"
+        },
+        {
+          "label": "At/near new 52w high (97%)",
+          "points": 11.0,
+          "max": 11,
+          "key": "prox52"
+        },
+        {
+          "label": "Steady buying: buying volume rising, trading above its average cost basis",
+          "points": 8.4,
+          "max": 12,
+          "key": "accum"
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 9.0,
+          "max": 9,
+          "key": "sector"
+        },
+        {
+          "label": "Each pullback held higher than the last",
+          "points": 8.0,
+          "max": 8,
+          "key": "hhhl"
+        },
+        {
+          "label": "Base tightening nicely (15% down to 8% range), quiet for 30 sessions",
+          "points": 3.6,
+          "max": 6,
+          "key": "vcp"
+        },
+        {
+          "label": "RSI 60 in sweet spot",
+          "points": 4.0,
+          "max": 4,
+          "key": "rsi"
+        },
+        {
+          "label": "History: 9 breakouts past year - 22% reached +4% before -3%, 78% hit -3% first (averaged +4.6% when it worked, -5.4% when it stopped out)",
+          "points": 1.2,
+          "max": 8,
+          "key": "history"
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 93 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly chart also trending up\nAt/near new 52w high (97%)\nSteady buying: buying volume rising, trading above its average cost basis\nSector among market leaders\nEach pullback held higher than the last\nBase tightening nicely (15% down to 8% range), quiet for 30 sessions\nRSI 60 in sweet spot\nHistory: 9 breakouts past year - 22% reached +4% before -3%, 78% hit -3% first (averaged +4.6% when it worked, -5.4% when it stopped out)",
+      "watchUntil": "2027-01-01",
+      "triggerAbove": 278.45,
+      "invalidBelow": 253.19,
+      "status": "WATCH",
+      "marketMood": "Neutral",
+      "scoreChangeFromPrior": {
+        "priorScore": 89,
+        "priorDate": "2026-12-22",
+        "totalDelta": -2,
+        "factorDeltas": []
+      },
+      "watchTrend": "Unchanged",
+      "recentNews": [
+        {
+          "title": "MEESHO Share Price Today - Meesho on NSE/BSE",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCSXZ1SWp3R1NTcmU4VVlxUDNSQlp0akpyTTdSTDZwbzZnQlViWnlQbDY1LVE2X2FxUkVxVWxRNUtfMlIwV0p2V09xRVQ4VVE?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Meesho ESOP 2024 Share Allotment: What Investors Should Know",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0RkOGtxelVOYThpdHg0a3VoNExtVUt3VHJSdDhac2E3eXdXaG9jd2VBOGk1c0gyaUNZQmYxZ3g2S0pKajgzLThnUlhHRXZ3Nlh5QkNtWlJCODVSQUhmaW00eDktTHpUTUtEMW1QT25QQldxZW5QVmZCOE94U09qWXkwaTF1Wlp4b1VnWjdpMndGMHlrbFdGZGZwUXBCakRnaTdCM0xZb0tWQWtQa0RhOVBESGtRZG8?oc=5",
+          "source": "Kalkine India",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "GROWW-2026-12-23",
+      "date": "2026-12-23",
+      "symbol": "GROWW",
+      "companyName": "Billionbrains Garage Ventures Ltd.",
+      "sector": "Financial Services",
+      "closePrice": 242.0,
+      "projectedEntry": 247.64,
+      "buyZone": "245.2 - 250.1",
+      "stopLoss": 225.09,
+      "target": 285.23,
+      "target1": 285.23,
+      "target2": 307.78,
+      "riskReward": 1.67,
+      "target1Pct": 15.2,
+      "potentialPct": 24.3,
+      "resistance": 247.64,
+      "distToResistancePct": 2.33,
+      "triggerReadiness": 22,
+      "emaSpreadPct": 14.56,
+      "williamsR": -28.3,
+      "avgRejectionPct": 5.3,
+      "daysSinceLastTouch": 1,
+      "williamsRLabel": "Neutral",
+      "macdHist": -0.334,
+      "macdRising": true,
+      "emaConvergenceLabel": "Spread out - already trending",
+      "ret1mo": 11.3,
+      "ret3mo": 29.4,
+      "ret6mo": 19.8,
+      "volumeGapText": "Volume at 0.6x - needs 1.5x to confirm",
+      "estDaysToTrigger": 1,
+      "nearestSupport": 224.65,
+      "rvol": 0.6,
+      "ema20Level": 233.52,
+      "atrValue": 7.52,
+      "atrPct": 3.035682775683711,
+      "adxValue": 42.9,
+      "adxLabel": "Strong trend",
+      "distFrom52wHighPct": 0.0,
+      "near52wLabel": "At ATH",
+      "near52wStars": 5,
+      "avgDailyValueCr": 731.0,
+      "closingRangePct": 84,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "estDays": 9,
+      "estDaysRange": "9-25",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 86,
+      "confidenceScore": 86,
+      "percentile": 98,
+      "rsRankAtSignal": 92,
+      "adxAtSignal": 42.9,
+      "volRatioAtSignal": 0.6,
+      "rawRank": 3,
+      "scoredCount": 106,
+      "gradeLabel": "A",
+      "setupType": "Base breakout setup",
+      "sectorStrong": false,
+      "breakoutHistory": {
+        "n": 10,
+        "winRate": 40,
+        "stopRate": 60,
+        "neitherRate": 0,
+        "avg5d": 1.7,
+        "avgWinMove": 6.7,
+        "avgStopMove": -4.8,
+        "medianWinMove": 6.3,
+        "bestWinMove": 9.6,
+        "worstStopMove": -6.4,
+        "fastestWinDays": 1,
+        "typicalWinDays": 2,
+        "slowestWinDays": 2,
+        "periodStart": "2025-11-12",
+        "periodEnd": "2026-12-23",
+        "stability": "Stable",
+        "winQ25": 4.6,
+        "winQ75": 8.3,
+        "recentEvents": [
+          {
+            "date": "2026-12-04",
+            "outcome": "stop",
+            "movePct": -3.47
+          },
+          {
+            "date": "2026-11-03",
+            "outcome": "win",
+            "movePct": 9.6
+          },
+          {
+            "date": "2026-10-16",
+            "outcome": "stop",
+            "movePct": -6.0
+          },
+          {
+            "date": "2026-08-25",
+            "outcome": "stop",
+            "movePct": -3.9
+          },
+          {
+            "date": "2026-07-15",
+            "outcome": "stop",
+            "movePct": -5.45
+          },
+          {
+            "date": "2026-06-12",
+            "outcome": "win",
+            "movePct": 4.54
+          }
+        ]
+      },
+      "rsRank": 92.0,
+      "summary": "A (86/100): trading 2.3% below its pivot Rs247.6 after a 32-day base. Volume 0.6x average (P25), RS Rank 92, weekly and daily trends aligned. About 24.3% upside to T2 at 1.67:1 risk-reward, target expected in ~9 trading days once it triggers.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 92 - market leader",
+          "points": 17.0,
+          "max": 17,
+          "key": "rsrank"
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 14.0,
+          "max": 14,
+          "key": "ema"
+        },
+        {
+          "label": "Weekly chart also trending up",
+          "points": 11.0,
+          "max": 11,
+          "key": "weekly"
+        },
+        {
+          "label": "At/near new 52w high (98%)",
+          "points": 11.0,
+          "max": 11,
+          "key": "prox52"
+        },
+        {
+          "label": "Steady buying: buying volume rising, money flowing in, trading above its average cost basis",
+          "points": 12.0,
+          "max": 12,
+          "key": "accum"
+        },
+        {
+          "label": "Sector not leading",
+          "points": 0.0,
+          "max": 9,
+          "key": "sector"
+        },
+        {
+          "label": "Each pullback held higher than the last",
+          "points": 8.0,
+          "max": 8,
+          "key": "hhhl"
+        },
+        {
+          "label": "Base tightening nicely (14% down to 7% range), quiet for 32 sessions",
+          "points": 5.4,
+          "max": 6,
+          "key": "vcp"
+        },
+        {
+          "label": "RSI 62 in sweet spot",
+          "points": 4.0,
+          "max": 4,
+          "key": "rsi"
+        },
+        {
+          "label": "History: 10 breakouts past year - 40% reached +4% before -3%, 60% hit -3% first (averaged +6.7% when it worked, -4.8% when it stopped out)",
+          "points": 1.2,
+          "max": 8,
+          "key": "history"
+        },
+        {
+          "label": "Pattern: Bullish engulfing",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 92 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly chart also trending up\nAt/near new 52w high (98%)\nSteady buying: buying volume rising, money flowing in, trading above its average cost basis\nEach pullback held higher than the last\nBase tightening nicely (14% down to 7% range), quiet for 32 sessions\nRSI 62 in sweet spot\nHistory: 10 breakouts past year - 40% reached +4% before -3%, 60% hit -3% first (averaged +6.7% when it worked, -4.8% when it stopped out)\nPattern: Bullish engulfing",
+      "watchUntil": "2027-01-01",
+      "triggerAbove": 247.64,
+      "invalidBelow": 225.09,
+      "status": "WATCH",
+      "marketMood": "Neutral",
+      "scoreChangeFromPrior": {
+        "priorScore": 78,
+        "priorDate": "2026-12-22",
+        "totalDelta": 8,
+        "factorDeltas": [
+          {
+            "label": "Base tightening nicely (14% down to 7% range), quiet for 32 sessions",
+            "delta": 5.4
+          }
+        ]
+      },
+      "watchTrend": "Improving",
+      "recentNews": [
+        {
+          "title": "Groww Share Price",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BTUlLMDBUd3d1LTR1MnptREhXalo0N0ZvRmltUEZVandlaEx2NVVZM01OT01SRnktU01wbms3Y2prOVVXdFcxZklJb0xqQ3BWOUNZcndXWTJkMkgtRU1oQW1fYVZWSTNqZlU4bVBtejNCUQ?oc=5",
+          "source": "Upstox",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Groww crosses 5 crore demat accounts to become first investment platform in India to this milestone",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazNQWGtRcEFBSXNOY3hPb3BILW9idHlNRnNOX3NqM21FSXctOGdPM3JRaExBZmV2d21XMGU2NU1PZkMzWlBOMjNKN2dDTEZpcFRCZmxzeFBXdmRldE1YSVVuRndsbGo4Tl8ybGJWTzA0M2FRQ0lTSXh3ZWk4cUJkVUJEZHVIWDMzS3JBc01aa3NVTHRrcU1DckxUdkVfTktrQXFKd09ZSUdKRU5tZGdaa0ZHN1ZYeEtIRjZmcjlYdDBXODNhbTM3UnNQbU5OTDFKX1RLTTJ6V3ZINTBUTkpRT1FCSEV5bExobng2WUNsbHFWaXZ2TTFRVG1OVFN1eVotaWpV0gGIAkFVX3lxTE5ZdzdmTEdneVRfMnpMUG5rMVRwNktsLWNhcUpTanZLR003TkdQdWlvd2U0ajRIQkdlUGZNU2ZoSFhsdDNpMTFWbnFmQmZCaXFYdTQyZ0FCNFpUdl9lYUdQTlVrd1BydDJodFJBQkt3VjZFSUJZaTZzZXBuaUdMLWJrWENQTl9BV29FZ3F5VzhqeUZneVZiYXZ1dEw5T1FqNUIyOEdRQzFMa1JmQTVVWUxYWlpkS3gxMFQ0cTEyaEU5VFBPY3NCUFEyT1RzNDZLNzZSMFpWYTQxR1dQTnVPYUZRSVlkT0E3T2ZUNGN1RVVobW12SFVyckliRl9iWVNBamxPSl9ua0NFcA?oc=5",
+          "source": "The Economic Times",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "URBANCO-2026-12-23",
+      "date": "2026-12-23",
+      "symbol": "URBANCO",
+      "companyName": "Urban Company Ltd.",
+      "sector": "Consumer Services",
+      "closePrice": 206.8,
+      "projectedEntry": 208.9,
+      "buyZone": "206.8 - 211.0",
+      "stopLoss": 182.66,
+      "target": 252.63,
+      "target1": 252.63,
+      "target2": 278.86,
+      "riskReward": 1.67,
+      "target1Pct": 20.9,
+      "potentialPct": 33.5,
+      "resistance": 208.9,
+      "distToResistancePct": 1.02,
+      "triggerReadiness": 66,
+      "emaSpreadPct": 16.83,
+      "williamsR": -8.9,
+      "avgRejectionPct": 7.9,
+      "daysSinceLastTouch": 1,
+      "williamsRLabel": "Overbought",
+      "macdHist": 0.617,
+      "macdRising": true,
+      "emaConvergenceLabel": "Spread out - already trending",
+      "ret1mo": 25.4,
+      "ret3mo": 22.4,
+      "ret6mo": 57.5,
+      "volumeGapText": "Volume at 0.7x - needs 1.5x to confirm",
+      "estDaysToTrigger": 1,
+      "nearestSupport": 181.38,
+      "rvol": 0.71,
+      "ema20Level": 190.9,
+      "atrValue": 8.75,
+      "atrPct": 4.186295633624989,
+      "adxValue": 37.1,
+      "adxLabel": "Strong trend",
+      "distFrom52wHighPct": 0.0,
+      "near52wLabel": "At ATH",
+      "near52wStars": 5,
+      "avgDailyValueCr": 270.9,
+      "closingRangePct": 88,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "estDays": 9,
+      "estDaysRange": "9-25",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 84,
+      "confidenceScore": 84,
+      "percentile": 97,
+      "rsRankAtSignal": 96,
+      "adxAtSignal": 37.1,
+      "volRatioAtSignal": 0.71,
+      "rawRank": 4,
+      "scoredCount": 106,
+      "gradeLabel": "A",
+      "setupType": "Base breakout setup",
+      "sectorStrong": true,
+      "breakoutHistory": {
+        "n": 13,
+        "winRate": 8,
+        "stopRate": 85,
+        "neitherRate": 8,
+        "avg5d": -1.9,
+        "avgWinMove": 8.7,
+        "avgStopMove": -4.5,
+        "medianWinMove": 8.7,
+        "bestWinMove": 8.7,
+        "worstStopMove": -6.5,
+        "fastestWinDays": 1,
+        "typicalWinDays": 1,
+        "slowestWinDays": 1,
+        "periodStart": "2025-09-17",
+        "periodEnd": "2026-12-23",
+        "stability": null,
+        "winQ25": null,
+        "winQ75": null,
+        "recentEvents": [
+          {
+            "date": "2026-12-03",
+            "outcome": "stop",
+            "movePct": -3.61
+          },
+          {
+            "date": "2026-11-30",
+            "outcome": "stop",
+            "movePct": -3.7
+          },
+          {
+            "date": "2026-11-19",
+            "outcome": "stop",
+            "movePct": -5.14
+          },
+          {
+            "date": "2026-11-12",
+            "outcome": "stop",
+            "movePct": -4.41
+          },
+          {
+            "date": "2026-09-03",
+            "outcome": "stop",
+            "movePct": -4.47
+          },
+          {
+            "date": "2026-08-21",
+            "outcome": "win",
+            "movePct": 8.66
+          }
+        ]
+      },
+      "rsRank": 96.0,
+      "summary": "A (84/100): trading 1.0% below its pivot Rs208.9 after a 16-day base. Volume 0.7x average (P71), RS Rank 96, weekly and daily trends aligned. About 33.5% upside to T2 at 1.67:1 risk-reward, target expected in ~9 trading days once it triggers.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 96 - market leader",
+          "points": 17.0,
+          "max": 17,
+          "key": "rsrank"
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 14.0,
+          "max": 14,
+          "key": "ema"
+        },
+        {
+          "label": "Weekly chart also trending up",
+          "points": 11.0,
+          "max": 11,
+          "key": "weekly"
+        },
+        {
+          "label": "At/near new 52w high (99%)",
+          "points": 11.0,
+          "max": 11,
+          "key": "prox52"
+        },
+        {
+          "label": "Steady buying: buying volume rising, money flowing in, trading above its average cost basis",
+          "points": 12.0,
+          "max": 12,
+          "key": "accum"
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 9.0,
+          "max": 9,
+          "key": "sector"
+        },
+        {
+          "label": "No clear rising pattern yet",
+          "points": 0.0,
+          "max": 8,
+          "key": "hhhl"
+        },
+        {
+          "label": "Base tightening nicely (24% down to 11% range), quiet for 16 sessions",
+          "points": 2.7,
+          "max": 6,
+          "key": "vcp"
+        },
+        {
+          "label": "RSI 67 in sweet spot",
+          "points": 4.0,
+          "max": 4,
+          "key": "rsi"
+        },
+        {
+          "label": "History: 13 breakouts past year - 8% reached +4% before -3%, 85% hit -3% first (averaged +8.7% when it worked, -4.5% when it stopped out)",
+          "points": 1.2,
+          "max": 8,
+          "key": "history"
+        },
+        {
+          "label": "Pattern: Bullish engulfing",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "High",
+      "grade": "B",
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 96 - market leader\nEMA20 > EMA50 > EMA200 aligned\nWeekly chart also trending up\nAt/near new 52w high (99%)\nSteady buying: buying volume rising, money flowing in, trading above its average cost basis\nSector among market leaders\nBase tightening nicely (24% down to 11% range), quiet for 16 sessions\nRSI 67 in sweet spot\nHistory: 13 breakouts past year - 8% reached +4% before -3%, 85% hit -3% first (averaged +8.7% when it worked, -4.5% when it stopped out)\nPattern: Bullish engulfing",
+      "watchUntil": "2027-01-01",
+      "triggerAbove": 208.9,
+      "invalidBelow": 182.66,
+      "status": "WATCH",
+      "marketMood": "Neutral",
+      "scoreChangeFromPrior": {
+        "priorScore": 78,
+        "priorDate": "2026-12-22",
+        "totalDelta": 6,
+        "factorDeltas": [
+          {
+            "label": "At/near new 52w high (99%)",
+            "delta": 4.4
+          }
+        ]
+      },
+      "watchTrend": "Improving",
+      "recentNews": [
+        {
+          "title": "Urban Company Ltd. Share Price Today - Urban Company Ltd. Stock Price Live NSE/BSE",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTd3blpZMTZHRlJobC1NT0RyamVBWTVUZGpUSWgxYy0tN3hwUHhiY0lweUtZRHItTTRCamoyV2dSRXVuLU14R0hIM1Q4Y0xlRUJ0RXFnYjdGaS1reG9Ld2U5ZFlVdUhMMDRRM1ZCa0Rhekx2NUFYREt0bDF0Yklnd1R3?oc=5",
+          "source": "CNBC TV18",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "PWL-2026-12-23",
+      "date": "2026-12-23",
+      "symbol": "PWL",
+      "companyName": "Physicswallah Ltd.",
+      "sector": "Consumer Services",
+      "closePrice": 147.36,
+      "projectedEntry": 150.77,
+      "buyZone": "149.3 - 152.3",
+      "stopLoss": 134.27,
+      "target": 178.27,
+      "target1": 178.27,
+      "target2": 194.77,
+      "riskReward": 1.67,
+      "target1Pct": 18.2,
+      "potentialPct": 29.2,
+      "resistance": 150.77,
+      "distToResistancePct": 2.31,
+      "triggerReadiness": 23,
+      "emaSpreadPct": 8.55,
+      "williamsR": -24.6,
+      "avgRejectionPct": 8.0,
+      "daysSinceLastTouch": 8,
+      "williamsRLabel": "Neutral",
+      "macdHist": 0.035,
+      "macdRising": true,
+      "emaConvergenceLabel": "Spread out - already trending",
+      "ret1mo": 8.6,
+      "ret3mo": 9.7,
+      "ret6mo": 18.7,
+      "volumeGapText": "Volume at 1.0x - needs 1.5x to confirm",
+      "estDaysToTrigger": 1,
+      "nearestSupport": 134.4,
+      "rvol": 1.02,
+      "ema20Level": 141.52,
+      "atrValue": 5.5,
+      "atrPct": 3.6478766950582413,
+      "adxValue": 19.0,
+      "adxLabel": "Weak trend",
+      "distFrom52wHighPct": -5.4,
+      "near52wLabel": "Approaching ATH",
+      "near52wStars": 3,
+      "avgDailyValueCr": 120.9,
+      "closingRangePct": 79,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "estDays": 9,
+      "estDaysRange": "9-25",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 83,
+      "confidenceScore": 83,
+      "percentile": 96,
+      "rsRankAtSignal": 80,
+      "adxAtSignal": 19.0,
+      "volRatioAtSignal": 1.02,
+      "rawRank": 5,
+      "scoredCount": 106,
+      "gradeLabel": "A",
+      "setupType": "Base breakout setup",
+      "sectorStrong": true,
+      "breakoutHistory": {
+        "n": 8,
+        "winRate": 50,
+        "stopRate": 50,
+        "neitherRate": 0,
+        "avg5d": 2.9,
+        "avgWinMove": 8.1,
+        "avgStopMove": -5.4,
+        "medianWinMove": 7.3,
+        "bestWinMove": 13.0,
+        "worstStopMove": -7.9,
+        "fastestWinDays": 1,
+        "typicalWinDays": 1,
+        "slowestWinDays": 2,
+        "periodStart": "2025-11-18",
+        "periodEnd": "2026-12-23",
+        "stability": "Stable",
+        "winQ25": 6.6,
+        "winQ75": 8.9,
+        "recentEvents": [
+          {
+            "date": "2026-12-09",
+            "outcome": "stop",
+            "movePct": -6.77
+          },
+          {
+            "date": "2026-10-08",
+            "outcome": "stop",
+            "movePct": -3.87
+          },
+          {
+            "date": "2026-09-11",
+            "outcome": "stop",
+            "movePct": -7.88
+          },
+          {
+            "date": "2026-07-06",
+            "outcome": "win",
+            "movePct": 13.01
+          },
+          {
+            "date": "2026-07-02",
+            "outcome": "stop",
+            "movePct": -3.18
+          },
+          {
+            "date": "2026-06-19",
+            "outcome": "win",
+            "movePct": 7.19
+          }
+        ]
+      },
+      "rsRank": 80.0,
+      "summary": "A (83/100): trading 2.3% below its pivot Rs150.8 after a 24-day base. Volume 1.0x average (P67), RS Rank 80, weekly and daily trends aligned. About 29.2% upside to T2 at 1.67:1 risk-reward, target expected in ~9 trading days once it triggers.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 80",
+          "points": 12.8,
+          "max": 17,
+          "key": "rsrank"
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 14.0,
+          "max": 14,
+          "key": "ema"
+        },
+        {
+          "label": "Weekly chart also trending up",
+          "points": 11.0,
+          "max": 11,
+          "key": "weekly"
+        },
+        {
+          "label": "Near 52w high (92%)",
+          "points": 6.6,
+          "max": 11,
+          "key": "prox52"
+        },
+        {
+          "label": "Steady buying: buying volume rising, money flowing in, trading above its average cost basis",
+          "points": 12.0,
+          "max": 12,
+          "key": "accum"
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 9.0,
+          "max": 9,
+          "key": "sector"
+        },
+        {
+          "label": "Each pullback held higher than the last",
+          "points": 8.0,
+          "max": 8,
+          "key": "hhhl"
+        },
+        {
+          "label": "Base tightening nicely (16% down to 9% range), quiet for 24 sessions",
+          "points": 2.7,
+          "max": 6,
+          "key": "vcp"
+        },
+        {
+          "label": "RSI 61 in sweet spot",
+          "points": 4.0,
+          "max": 4,
+          "key": "rsi"
+        },
+        {
+          "label": "History: 8 breakouts past year - 50% reached +4% before -3%, 50% hit -3% first (averaged +8.1% when it worked, -5.4% when it stopped out)",
+          "points": 1.2,
+          "max": 8,
+          "key": "history"
+        },
+        {
+          "label": "Pattern: Bullish engulfing",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 80\nEMA20 > EMA50 > EMA200 aligned\nWeekly chart also trending up\nNear 52w high (92%)\nSteady buying: buying volume rising, money flowing in, trading above its average cost basis\nSector among market leaders\nEach pullback held higher than the last\nBase tightening nicely (16% down to 9% range), quiet for 24 sessions\nRSI 61 in sweet spot\nHistory: 8 breakouts past year - 50% reached +4% before -3%, 50% hit -3% first (averaged +8.1% when it worked, -5.4% when it stopped out)\nPattern: Bullish engulfing",
+      "watchUntil": "2027-01-01",
+      "triggerAbove": 150.77,
+      "invalidBelow": 134.27,
+      "status": "WATCH",
+      "marketMood": "Neutral",
+      "scoreChangeFromPrior": {
+        "priorScore": 74,
+        "priorDate": "2026-12-22",
+        "totalDelta": 9,
+        "factorDeltas": [
+          {
+            "label": "RS Rank 80",
+            "delta": 4.3
+          },
+          {
+            "label": "Near 52w high (92%)",
+            "delta": 3.3
+          }
+        ]
+      },
+      "watchTrend": "Improving",
+      "recentNews": []
+    },
+    {
+      "id": "ITCHOTELS-2026-12-23",
+      "date": "2026-12-23",
+      "symbol": "ITCHOTELS",
+      "companyName": "ITC Hotels Ltd.",
+      "sector": "Consumer Services",
+      "closePrice": 197.2,
+      "projectedEntry": 207.35,
+      "buyZone": "205.3 - 209.4",
+      "stopLoss": 191.54,
+      "target": 235.71,
+      "target1": 235.71,
+      "target2": 252.73,
+      "riskReward": 1.79,
+      "target1Pct": 13.7,
+      "potentialPct": 21.9,
+      "resistance": 207.35,
+      "distToResistancePct": 5.15,
+      "triggerReadiness": 0,
+      "emaSpreadPct": 10.32,
+      "williamsR": -73.1,
+      "avgRejectionPct": 4.7,
+      "daysSinceLastTouch": 6,
+      "williamsRLabel": "Neutral",
+      "macdHist": -1.415,
+      "macdRising": false,
+      "emaConvergenceLabel": "Spread out - already trending",
+      "ret1mo": 5.7,
+      "ret3mo": 21.8,
+      "ret6mo": 9.6,
+      "volumeGapText": "Volume at 0.1x - needs 1.5x to confirm",
+      "estDaysToTrigger": 2,
+      "nearestSupport": 193.47,
+      "rvol": 0.14,
+      "ema20Level": 196.37,
+      "atrValue": 5.67,
+      "atrPct": 2.7357320543138197,
+      "adxValue": 53.1,
+      "adxLabel": "Strong trend",
+      "distFrom52wHighPct": 0.0,
+      "near52wLabel": "At ATH",
+      "near52wStars": 5,
+      "avgDailyValueCr": 223.8,
+      "closingRangePct": 46,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "estDays": 9,
+      "estDaysRange": "9-25",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 82,
+      "confidenceScore": 82,
+      "percentile": 95,
+      "rsRankAtSignal": 78,
+      "adxAtSignal": 53.1,
+      "volRatioAtSignal": 0.14,
+      "rawRank": 6,
+      "scoredCount": 106,
+      "gradeLabel": "A",
+      "setupType": "Ascending triangle",
+      "sectorStrong": true,
+      "breakoutHistory": {
+        "n": 8,
+        "winRate": 25,
+        "stopRate": 38,
+        "neitherRate": 38,
+        "avg5d": -0.7,
+        "avgWinMove": 6.7,
+        "avgStopMove": -4.6,
+        "medianWinMove": 6.7,
+        "bestWinMove": 8.5,
+        "worstStopMove": -5.7,
+        "fastestWinDays": 1,
+        "typicalWinDays": 1,
+        "slowestWinDays": 1,
+        "periodStart": "2025-08-14",
+        "periodEnd": "2026-12-23",
+        "stability": null,
+        "winQ25": null,
+        "winQ75": null,
+        "recentEvents": [
+          {
+            "date": "2026-11-30",
+            "outcome": "win",
+            "movePct": 4.93
+          },
+          {
+            "date": "2026-11-19",
+            "outcome": "neither",
+            "movePct": 1.33
+          },
+          {
+            "date": "2026-11-05",
+            "outcome": "neither",
+            "movePct": -0.65
+          },
+          {
+            "date": "2026-07-07",
+            "outcome": "stop",
+            "movePct": -5.65
+          },
+          {
+            "date": "2026-06-18",
+            "outcome": "win",
+            "movePct": 8.48
+          },
+          {
+            "date": "2026-05-06",
+            "outcome": "stop",
+            "movePct": -3.36
+          }
+        ]
+      },
+      "rsRank": 78.0,
+      "summary": "A (82/100): trading 5.1% below its pivot Rs207.3 after a 24-day base. Volume 0.1x average (P26), RS Rank 78, weekly and daily trends aligned. About 21.9% upside to T2 at 1.79:1 risk-reward, target expected in ~9 trading days once it triggers.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 78",
+          "points": 8.5,
+          "max": 17,
+          "key": "rsrank"
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 14.0,
+          "max": 14,
+          "key": "ema"
+        },
+        {
+          "label": "Weekly chart also trending up",
+          "points": 11.0,
+          "max": 11,
+          "key": "weekly"
+        },
+        {
+          "label": "At/near new 52w high (95%)",
+          "points": 11.0,
+          "max": 11,
+          "key": "prox52"
+        },
+        {
+          "label": "Steady buying: buying volume rising, trading above its average cost basis",
+          "points": 8.4,
+          "max": 12,
+          "key": "accum"
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 9.0,
+          "max": 9,
+          "key": "sector"
+        },
+        {
+          "label": "Each pullback held higher than the last",
+          "points": 8.0,
+          "max": 8,
+          "key": "hhhl"
+        },
+        {
+          "label": "Base tightening nicely (18% down to 7% range), quiet for 24 sessions",
+          "points": 4.5,
+          "max": 6,
+          "key": "vcp"
+        },
+        {
+          "label": "RSI 56 in sweet spot",
+          "points": 4.0,
+          "max": 4,
+          "key": "rsi"
+        },
+        {
+          "label": "History: 8 breakouts past year - 25% reached +4% before -3%, 38% hit -3% first (averaged +6.7% when it worked, -4.6% when it stopped out)",
+          "points": 1.2,
+          "max": 8,
+          "key": "history"
+        },
+        {
+          "label": "Pattern: Inside bar",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "MACD not bullish or improving",
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 78\nEMA20 > EMA50 > EMA200 aligned\nWeekly chart also trending up\nAt/near new 52w high (95%)\nSteady buying: buying volume rising, trading above its average cost basis\nSector among market leaders\nEach pullback held higher than the last\nBase tightening nicely (18% down to 7% range), quiet for 24 sessions\nRSI 56 in sweet spot\nHistory: 8 breakouts past year - 25% reached +4% before -3%, 38% hit -3% first (averaged +6.7% when it worked, -4.6% when it stopped out)\nPattern: Inside bar",
+      "watchUntil": "2027-01-01",
+      "triggerAbove": 207.35,
+      "invalidBelow": 191.54,
+      "status": "WATCH",
+      "marketMood": "Neutral",
+      "scoreChangeFromPrior": {
+        "priorScore": 75,
+        "priorDate": "2026-12-22",
+        "totalDelta": 7,
+        "factorDeltas": [
+          {
+            "label": "At/near new 52w high (95%)",
+            "delta": 4.4
+          }
+        ]
+      },
+      "watchTrend": "Improving",
+      "recentNews": [
+        {
+          "title": "ITC Hotels (NSE:ITCHOTELS) Allots 21,540 Shares Under ESOP Scheme: Details and Investor Impact",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSE5wTjZobFkweHp5NF85WHBqU0JGaUYtUVpLLVpwTXNBeUlDQy0yZUtGV3NlVERFVkhnSk1NMFNpdUZqSXB4Tll3RTE2cWFGTUd2YWFITEMxd3c2WEZuNHM3SmRLM3AwOEtaQ0dJaWhMUE5SRWlsa1NMMW5XQmJHaDdkYWh5R1ltUDczUmhNQVhfdUM2YVdOU2hLR1hjN2d2VG1BRmNyWnNTaG14VmpzRm9BeE5SUE5EVXBBb1FBQVlFV2EyN0pLRFdGOVZibTVSOWc?oc=5",
+          "source": "Kalkine Media",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "ITC Hotels ESOP Share Allotment December 2026",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM09saTI1MUVrQ2pjTE5xb0FNX1N5OXU4Q1Y2eDAyeWszU1dRd25lSTB2aEdrY3hEeE5GdjBfT3BQRTVnLWtzd3VxaWdobzJlZnNXN3QyanFtVjRQeWhvV2p0OUJlRXluOXZ0cE5LUGxaLWZnNm9yZjVlQ1VpOGtVMURGbDRGN0ZTMDQ1c3BLZEU2Qk9ZUl95TGUyeXFwUnZEUW4tcDBQd0NsRFN6Ykc5dnBZelcyWmNkNXc3YVBWY0lRemswaGV0eDBOb0cwWmNSY1JJ?oc=5",
+          "source": "Kalkine India",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "ITC Hotels Target Share Price, ITC Hotels Share Price Forecast",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbWNiMTdpSVhXUU9qZjhHU0lUNVFCNlEyMnNpSERpU0dkbmloYzdwY2JkZ1pNcWQxOEtmN1c3ZDlYV1J2anB1c3c3ZFpIMDE2OVlldzJOYnNYdFhFWUhXaUd5N050SFF2TzBRWXBKZlJwQzAzSk1Ed19oWlg0Y2ZrRUFpbmVlM20tYWc?oc=5",
+          "source": "The Economic Times",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "BELRISE-2026-12-23",
+      "date": "2026-12-23",
+      "symbol": "BELRISE",
+      "companyName": "Belrise Industries Ltd.",
+      "sector": "Automobile and Auto Components",
+      "closePrice": 283.0,
+      "projectedEntry": 287.5,
+      "buyZone": "284.6 - 290.4",
+      "stopLoss": 257.46,
+      "target": 337.56,
+      "target1": 337.56,
+      "target2": 367.6,
+      "riskReward": 1.67,
+      "target1Pct": 17.4,
+      "potentialPct": 27.9,
+      "resistance": 287.5,
+      "distToResistancePct": 1.59,
+      "triggerReadiness": 47,
+      "emaSpreadPct": 9.46,
+      "williamsR": -9.8,
+      "avgRejectionPct": null,
+      "daysSinceLastTouch": 0,
+      "williamsRLabel": "Overbought",
+      "macdHist": 4.323,
+      "macdRising": true,
+      "emaConvergenceLabel": "Spread out - already trending",
+      "ret1mo": 17.1,
+      "ret3mo": 14.1,
+      "ret6mo": 18.6,
+      "volumeGapText": "Volume at 1.4x - needs 1.5x to confirm",
+      "estDaysToTrigger": 1,
+      "nearestSupport": 231.5,
+      "rvol": 1.4,
+      "ema20Level": 249.08,
+      "atrValue": 10.01,
+      "atrPct": 3.4824021008315906,
+      "adxValue": 31.7,
+      "adxLabel": "Strong trend",
+      "distFrom52wHighPct": 0.0,
+      "near52wLabel": "At ATH",
+      "near52wStars": 5,
+      "avgDailyValueCr": 400.1,
+      "closingRangePct": 57,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "estDays": 9,
+      "estDaysRange": "9-25",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 79,
+      "confidenceScore": 79,
+      "percentile": 94,
+      "rsRankAtSignal": 89,
+      "adxAtSignal": 31.7,
+      "volRatioAtSignal": 1.4,
+      "rawRank": 7,
+      "scoredCount": 106,
+      "gradeLabel": "B",
+      "setupType": "Momentum continuation",
+      "sectorStrong": true,
+      "breakoutHistory": {
+        "n": 14,
+        "winRate": 36,
+        "stopRate": 64,
+        "neitherRate": 0,
+        "avg5d": -1.7,
+        "avgWinMove": 5.4,
+        "avgStopMove": -3.8,
+        "medianWinMove": 4.8,
+        "bestWinMove": 8.1,
+        "worstStopMove": -4.9,
+        "fastestWinDays": 1,
+        "typicalWinDays": 3,
+        "slowestWinDays": 5,
+        "periodStart": "2025-08-14",
+        "periodEnd": "2026-12-23",
+        "stability": "Stable",
+        "winQ25": 4.5,
+        "winQ75": 5.7,
+        "recentEvents": [
+          {
+            "date": "2026-11-16",
+            "outcome": "stop",
+            "movePct": -3.4
+          },
+          {
+            "date": "2026-09-23",
+            "outcome": "stop",
+            "movePct": -3.03
+          },
+          {
+            "date": "2026-09-18",
+            "outcome": "win",
+            "movePct": 4.46
+          },
+          {
+            "date": "2026-08-12",
+            "outcome": "stop",
+            "movePct": -4.11
+          },
+          {
+            "date": "2026-08-07",
+            "outcome": "win",
+            "movePct": 8.05
+          },
+          {
+            "date": "2026-06-22",
+            "outcome": "stop",
+            "movePct": -3.18
+          }
+        ]
+      },
+      "rsRank": 89.0,
+      "summary": "B (79/100): trading 1.6% below its pivot Rs287.5. Volume 1.4x average (P98), RS Rank 89, weekly and daily trends aligned. About 27.9% upside to T2 at 1.67:1 risk-reward, target expected in ~9 trading days once it triggers.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 89",
+          "points": 12.8,
+          "max": 17,
+          "key": "rsrank"
+        },
+        {
+          "label": "EMA20 > EMA50 > EMA200 aligned",
+          "points": 14.0,
+          "max": 14,
+          "key": "ema"
+        },
+        {
+          "label": "Weekly chart also trending up",
+          "points": 11.0,
+          "max": 11,
+          "key": "weekly"
+        },
+        {
+          "label": "At/near new 52w high (98%)",
+          "points": 11.0,
+          "max": 11,
+          "key": "prox52"
+        },
+        {
+          "label": "Steady buying: buying volume rising, money flowing in, trading above its average cost basis",
+          "points": 12.0,
+          "max": 12,
+          "key": "accum"
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 9.0,
+          "max": 9,
+          "key": "sector"
+        },
+        {
+          "label": "Each pullback held higher than the last",
+          "points": 8.0,
+          "max": 8,
+          "key": "hhhl"
+        },
+        {
+          "label": "No real tightening yet",
+          "points": 0.0,
+          "max": 6,
+          "key": "vcp"
+        },
+        {
+          "label": "RSI 81 outside range",
+          "points": 0.0,
+          "max": 4,
+          "key": "rsi"
+        },
+        {
+          "label": "History: 14 breakouts past year - 36% reached +4% before -3%, 64% hit -3% first (averaged +5.4% when it worked, -3.8% when it stopped out)",
+          "points": 1.2,
+          "max": 8,
+          "key": "history"
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "RSI 81 outside 50-70",
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 89\nEMA20 > EMA50 > EMA200 aligned\nWeekly chart also trending up\nAt/near new 52w high (98%)\nSteady buying: buying volume rising, money flowing in, trading above its average cost basis\nSector among market leaders\nEach pullback held higher than the last\nHistory: 14 breakouts past year - 36% reached +4% before -3%, 64% hit -3% first (averaged +5.4% when it worked, -3.8% when it stopped out)",
+      "watchUntil": "2027-01-01",
+      "triggerAbove": 287.5,
+      "invalidBelow": 257.46,
+      "status": "WATCH",
+      "marketMood": "Neutral",
+      "scoreChangeFromPrior": {
+        "priorScore": 79,
+        "priorDate": "2026-12-22",
+        "totalDelta": 0,
+        "factorDeltas": []
+      },
+      "watchTrend": "Unchanged",
+      "recentNews": [
+        {
+          "title": "BELRISE INDUSTRIES LTD Share Price",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZUUZlVERWZlhBeWFKbjNnMjVLT1QzVkxCaHg0T2g1UFhMRWNHajJhYUsyY1k1d3dsZktKNW03aHRZUnpWRjV3VzJpbWpFMUxIM05ZNXlhNHZOcHpPQ0g4WkpmWGlScmRQZTJUZk53?oc=5",
+          "source": "Upstox",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Belrise Industries Shares Rise After ₹900 Crore AE Group Acquisition Opens Doors to High-Margin Aerospace Manufacturing",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTnZpT0w5OU9VOG91SzJCenVxVVRtTjM4ZDBwV1U0RG9La05kQUcyWVVMeFpBNTJOZjFUUG9yNkxVanFxeURlaXByeEZWQjVZa3BVS3pCUC1KbW8tRVI4Rm5YOXRvSVNBd3NKeHQwZXZnd2V6LUJsV1ZpTWNGUjhiTW10TEFJal96VjE0UFV0NVJfbTY0NzZROTlzUVVxZUF2NllSVzVnRmJGTXg3akNTdU5CX3MyLUlxZXdfRGd3SVo2Zk9oWHBEWDdoUzR1Y3RBSDFCenFnQTY5ZmNPTk84bFRJSkxNM01aZ3d2Zg?oc=5",
+          "source": "Kotak Neo",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "56% rise in a year! Small-cap stock jumps 8% on Spanish Aerospace acquisition deal | What should investors do?",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMXQyQXQyZmRLcXdMa3BpeEd6T2lTWmpBb21GSWhTTHk4TFRsQmQwNWxjMkdNS0RVMWNPYlJWR19jWEVSOHZkckJ1RFRsM0hqcnM1M1FvR0pQamVCRW1pMnJsNVQyS1haOFFHYkdObmt1Q2JuM2hIdDBNVS1LaVVjenJzRTJha0ZiNjVwWFkydGE4S1QzQlh3cGJuTl9UU1lrNDF0UlNpcmZQX0xzQVc1UWlQQ0dWLTlMenIybHFidF9BV1hlTWpWT1BDa0FvaEdfNlk4M0pMNHFROWRmVnhOWEl3dURrQWRUekZOT0ZQVE5kTDE1emN1QjZjYnhJSmMyQVRma0x6cTRNZ9IBjwJBVV95cUxPNG5FN0Z4QmoyQVF5YlQ0ZWdCVktwZURFaHBPdTN0OGVaQVk2QnplVS01Z3BMdTdIZmxtU1NzSXhBODk2QkY1bV8yeFJhT2FYYWJIQ0k4TWtNUmpGMjNwaDZXdExEU1prOWpxbXlBQUF1TE84N3hZUE9RZ1BCeFpMQS1fY2hrZks5cmlNaTI1WVB0YlZuVG5DcW9CdE1IaFhRaW9PNjJJWFRnblJyNlBxaUpCTWpxV2hhLWRVY3BBRFVhdW9IMk9kVGtnWlRVMVB4T1NUWllhNnJJWndZZXZiZnVRQWNjLVBmX092d1l0UGVWenJTbXExOXRrZEhmb0hSMnpBQUh4RGFVNE8yV2lR?oc=5",
+          "source": "Livemint",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "WELSPUNLIV-2026-12-23",
+      "date": "2026-12-23",
+      "symbol": "WELSPUNLIV",
+      "companyName": "Welspun Living Ltd.",
+      "sector": "Textiles",
+      "closePrice": 272.65,
+      "projectedEntry": 302.85,
+      "buyZone": "299.8 - 305.9",
+      "stopLoss": 267.03,
+      "target": 362.54,
+      "target1": 362.54,
+      "target2": 398.36,
+      "riskReward": 1.67,
+      "target1Pct": 19.7,
+      "potentialPct": 31.5,
+      "resistance": 302.85,
+      "distToResistancePct": 11.08,
+      "triggerReadiness": 0,
+      "emaSpreadPct": 27.6,
+      "williamsR": -67.6,
+      "avgRejectionPct": 9.8,
+      "daysSinceLastTouch": 5,
+      "williamsRLabel": "Neutral",
+      "macdHist": -4.046,
+      "macdRising": false,
+      "emaConvergenceLabel": "Spread out - already trending",
+      "ret1mo": -1.4,
+      "ret3mo": 21.4,
+      "ret6mo": 71.7,
+      "volumeGapText": "Volume at 0.6x - needs 1.5x to confirm",
+      "estDaysToTrigger": 3,
+      "nearestSupport": 258.15,
+      "rvol": 0.62,
+      "ema20Level": 278.61,
+      "atrValue": 11.94,
+      "atrPct": 3.9420553072623794,
+      "adxValue": 24.9,
+      "adxLabel": "Moderate trend",
+      "distFrom52wHighPct": 0.0,
+      "near52wLabel": "At ATH",
+      "near52wStars": 5,
+      "avgDailyValueCr": 130.5,
+      "closingRangePct": 95,
+      "horizon": "1m",
+      "horizonLabel": "1 month",
+      "estDays": 9,
+      "estDaysRange": "9-25",
+      "maxHoldDays": 22,
+      "holdingPeriod": "1 month",
+      "breakoutScore": 74,
+      "confidenceScore": 74,
+      "percentile": 93,
+      "rsRankAtSignal": 99,
+      "adxAtSignal": 24.9,
+      "volRatioAtSignal": 0.62,
+      "rawRank": 8,
+      "scoredCount": 106,
+      "gradeLabel": "B",
+      "setupType": "Base breakout setup",
+      "sectorStrong": true,
+      "breakoutHistory": {
+        "n": 19,
+        "winRate": 37,
+        "stopRate": 47,
+        "neitherRate": 16,
+        "avg5d": -0.6,
+        "avgWinMove": 5.4,
+        "avgStopMove": -5.1,
+        "medianWinMove": 5.2,
+        "bestWinMove": 7.0,
+        "worstStopMove": -6.1,
+        "fastestWinDays": 1,
+        "typicalWinDays": 2,
+        "slowestWinDays": 4,
+        "periodStart": "2025-08-14",
+        "periodEnd": "2026-12-23",
+        "stability": "Stable",
+        "winQ25": 4.9,
+        "winQ75": 5.8,
+        "recentEvents": [
+          {
+            "date": "2026-11-26",
+            "outcome": "win",
+            "movePct": 4.83
+          },
+          {
+            "date": "2026-11-20",
+            "outcome": "win",
+            "movePct": 5.85
+          },
+          {
+            "date": "2026-11-03",
+            "outcome": "win",
+            "movePct": 5.66
+          },
+          {
+            "date": "2026-10-01",
+            "outcome": "stop",
+            "movePct": -5.42
+          },
+          {
+            "date": "2026-09-22",
+            "outcome": "win",
+            "movePct": 5.19
+          },
+          {
+            "date": "2026-09-04",
+            "outcome": "neither",
+            "movePct": -0.4
+          }
+        ]
+      },
+      "rsRank": 99.0,
+      "summary": "B (74/100): trading 11.1% below its pivot Rs302.9 after a 22-day base. Volume 0.6x average (P45), RS Rank 99, weekly and daily trends aligned. About 31.5% upside to T2 at 1.67:1 risk-reward, target expected in ~9 trading days once it triggers.",
+      "scoreBreakdown": [
+        {
+          "label": "RS Rank 99 - market leader",
+          "points": 17.0,
+          "max": 17,
+          "key": "rsrank"
+        },
+        {
+          "label": "EMA20 above EMA50",
+          "points": 8.4,
+          "max": 14,
+          "key": "ema"
+        },
+        {
+          "label": "Weekly chart also trending up",
+          "points": 11.0,
+          "max": 11,
+          "key": "weekly"
+        },
+        {
+          "label": "Near 52w high (90%)",
+          "points": 6.6,
+          "max": 11,
+          "key": "prox52"
+        },
+        {
+          "label": "Steady buying: buying volume rising, trading above its average cost basis",
+          "points": 8.4,
+          "max": 12,
+          "key": "accum"
+        },
+        {
+          "label": "Sector among market leaders",
+          "points": 9.0,
+          "max": 9,
+          "key": "sector"
+        },
+        {
+          "label": "Each pullback held higher than the last",
+          "points": 8.0,
+          "max": 8,
+          "key": "hhhl"
+        },
+        {
+          "label": "No real tightening yet",
+          "points": 0.0,
+          "max": 6,
+          "key": "vcp"
+        },
+        {
+          "label": "RSI 48 acceptable",
+          "points": 2.0,
+          "max": 4,
+          "key": "rsi"
+        },
+        {
+          "label": "History: 19 breakouts past year - 37% reached +4% before -3%, 47% hit -3% first (averaged +5.4% when it worked, -5.1% when it stopped out)",
+          "points": 1.2,
+          "max": 8,
+          "key": "history"
+        },
+        {
+          "label": "Pattern: Inside bar",
+          "points": 2,
+          "max": 2
+        }
+      ],
+      "riskRating": "Medium",
+      "grade": "B",
+      "failedFilters": [
+        "RSI 48 outside 50-70",
+        "MACD not bullish or improving",
+        "volume below 1.5x average"
+      ],
+      "aiExplanation": "RS Rank 99 - market leader\nEMA20 above EMA50\nWeekly chart also trending up\nNear 52w high (90%)\nSteady buying: buying volume rising, trading above its average cost basis\nSector among market leaders\nEach pullback held higher than the last\nRSI 48 acceptable\nHistory: 19 breakouts past year - 37% reached +4% before -3%, 47% hit -3% first (averaged +5.4% when it worked, -5.1% when it stopped out)\nPattern: Inside bar",
+      "watchUntil": "2027-01-01",
+      "triggerAbove": 302.85,
+      "invalidBelow": 267.03,
+      "status": "WATCH",
+      "marketMood": "Neutral",
+      "scoreChangeFromPrior": {
+        "priorScore": 90,
+        "priorDate": "2026-12-18",
+        "totalDelta": -16,
+        "factorDeltas": [
+          {
+            "label": "EMA20 above EMA50",
+            "delta": -5.6
+          },
+          {
+            "label": "No real tightening yet",
+            "delta": -4.5
+          },
+          {
+            "label": "Near 52w high (90%)",
+            "delta": -4.4
+          },
+          {
+            "label": "RSI 48 acceptable",
+            "delta": -2.0
+          }
+        ]
+      },
+      "watchTrend": "Weakening",
+      "recentNews": [
+        {
+          "title": "Welspun India Share Price - Live NSE: WELSPUNLIV Stock Price & Chart",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5abV9PR204SWR4VUk3VGJGNG0weGlRMGVDQm1IWFUydGdMcVU1UnZ3S1dMYWk4LTNyOUh5bzNYMEEyYjVoMkFTNndXMk9pcFd1UnFpZVJmalJFcFR5Q2pVTWI5TVl6dk1xSDY2eElB?oc=5",
+          "source": "Upstox",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Welspun Living Limited Market Cap – NSE:WELSPUNLIV",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lV0x0dG1oTFNRdEUtbW9sRldSbzRSanRkU2VPbzE2QUIwRmdsMzE2eWU0YmhWZ0pFT3NhSWhLQjJzSUNrSElDR0hBOTVSVDNLdlNNQVo4SndqdkNFSW9kU1Z0emdRR1djd1BNb19fUnFsRzJxYkRyS29zMVVqQQ?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Welspun Living Share Price News: Valuation and Sector View",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DZWJ5Y0RYYTdBa2ZsZndlWmRfcE9sX3JLNVEtQzB2N3BTbG1NVVdkWURwSkZRN3pRbW1ETlowSzdsMF82dFU1QVRGMlVIaEdDRDVnOFY2WUFJU2tmOVV6UjZQY3BYLURqTjlZNlN1VnRJSkNIblZhTzZBQQ?oc=5",
+          "source": "Univest",
+          "date": "2026-12-16"
+        }
+      ]
     }
   ],
   "priorScores": {
@@ -128028,8 +129776,8 @@
       ]
     },
     "PPLPHARMA": {
-      "date": "2026-12-22",
-      "score": 87,
+      "date": "2026-12-23",
+      "score": 89,
       "breakdown": [
         {
           "label": "RS Rank 97 - market leader",
@@ -128050,7 +129798,7 @@
           "key": "weekly"
         },
         {
-          "label": "At/near new 52w high (99%)",
+          "label": "At/near new 52w high (98%)",
           "points": 11.0,
           "max": 11,
           "key": "prox52"
@@ -128080,7 +129828,7 @@
           "key": "vcp"
         },
         {
-          "label": "RSI 68 in sweet spot",
+          "label": "RSI 65 in sweet spot",
           "points": 4.0,
           "max": 4,
           "key": "rsi"
@@ -128090,6 +129838,11 @@
           "points": 1.2,
           "max": 8,
           "key": "history"
+        },
+        {
+          "label": "Pattern: NR7",
+          "points": 2,
+          "max": 2
         }
       ]
     },
@@ -128381,8 +130134,8 @@
       ]
     },
     "WELSPUNLIV": {
-      "date": "2026-12-18",
-      "score": 90,
+      "date": "2026-12-23",
+      "score": 74,
       "breakdown": [
         {
           "label": "RS Rank 99 - market leader",
@@ -128391,8 +130144,8 @@
           "key": "rsrank"
         },
         {
-          "label": "EMA20 > EMA50 > EMA200 aligned",
-          "points": 14.0,
+          "label": "EMA20 above EMA50",
+          "points": 8.4,
           "max": 14,
           "key": "ema"
         },
@@ -128403,8 +130156,8 @@
           "key": "weekly"
         },
         {
-          "label": "At/near new 52w high (96%)",
-          "points": 11.0,
+          "label": "Near 52w high (90%)",
+          "points": 6.6,
           "max": 11,
           "key": "prox52"
         },
@@ -128427,14 +130180,14 @@
           "key": "hhhl"
         },
         {
-          "label": "Base tightening nicely (22% down to 7% range), quiet for 19 sessions",
-          "points": 4.5,
+          "label": "No real tightening yet",
+          "points": 0.0,
           "max": 6,
           "key": "vcp"
         },
         {
-          "label": "RSI 63 in sweet spot",
-          "points": 4.0,
+          "label": "RSI 48 acceptable",
+          "points": 2.0,
           "max": 4,
           "key": "rsi"
         },
@@ -128445,7 +130198,7 @@
           "key": "history"
         },
         {
-          "label": "Pattern: NR7, Inside bar",
+          "label": "Pattern: Inside bar",
           "points": 2,
           "max": 2
         }
@@ -128523,11 +130276,11 @@
       ]
     },
     "MEESHO": {
-      "date": "2026-12-22",
-      "score": 89,
+      "date": "2026-12-23",
+      "score": 87,
       "breakdown": [
         {
-          "label": "RS Rank 92 - market leader",
+          "label": "RS Rank 93 - market leader",
           "points": 17.0,
           "max": 17,
           "key": "rsrank"
@@ -128545,7 +130298,7 @@
           "key": "weekly"
         },
         {
-          "label": "At/near new 52w high (96%)",
+          "label": "At/near new 52w high (97%)",
           "points": 11.0,
           "max": 11,
           "key": "prox52"
@@ -128569,13 +130322,13 @@
           "key": "hhhl"
         },
         {
-          "label": "Base tightening nicely (19% down to 8% range), quiet for 29 sessions",
+          "label": "Base tightening nicely (15% down to 8% range), quiet for 30 sessions",
           "points": 3.6,
           "max": 6,
           "key": "vcp"
         },
         {
-          "label": "RSI 59 in sweet spot",
+          "label": "RSI 60 in sweet spot",
           "points": 4.0,
           "max": 4,
           "key": "rsi"
@@ -128585,20 +130338,15 @@
           "points": 1.2,
           "max": 8,
           "key": "history"
-        },
-        {
-          "label": "Pattern: Inside bar",
-          "points": 2,
-          "max": 2
         }
       ]
     },
     "URBANCO": {
-      "date": "2026-12-22",
-      "score": 78,
+      "date": "2026-12-23",
+      "score": 84,
       "breakdown": [
         {
-          "label": "RS Rank 94 - market leader",
+          "label": "RS Rank 96 - market leader",
           "points": 17.0,
           "max": 17,
           "key": "rsrank"
@@ -128616,8 +130364,8 @@
           "key": "weekly"
         },
         {
-          "label": "Near 52w high (95%)",
-          "points": 6.6,
+          "label": "At/near new 52w high (99%)",
+          "points": 11.0,
           "max": 11,
           "key": "prox52"
         },
@@ -128640,13 +130388,13 @@
           "key": "hhhl"
         },
         {
-          "label": "Base tightening nicely (27% down to 12% range), quiet for 15 sessions",
+          "label": "Base tightening nicely (24% down to 11% range), quiet for 16 sessions",
           "points": 2.7,
           "max": 6,
           "key": "vcp"
         },
         {
-          "label": "RSI 61 in sweet spot",
+          "label": "RSI 67 in sweet spot",
           "points": 4.0,
           "max": 4,
           "key": "rsi"
@@ -128656,16 +130404,21 @@
           "points": 1.2,
           "max": 8,
           "key": "history"
+        },
+        {
+          "label": "Pattern: Bullish engulfing",
+          "points": 2,
+          "max": 2
         }
       ]
     },
     "PWL": {
-      "date": "2026-12-22",
-      "score": 74,
+      "date": "2026-12-23",
+      "score": 83,
       "breakdown": [
         {
-          "label": "RS Rank 76",
-          "points": 8.5,
+          "label": "RS Rank 80",
+          "points": 12.8,
           "max": 17,
           "key": "rsrank"
         },
@@ -128682,8 +130435,8 @@
           "key": "weekly"
         },
         {
-          "label": "89% of 52w high",
-          "points": 3.3,
+          "label": "Near 52w high (92%)",
+          "points": 6.6,
           "max": 11,
           "key": "prox52"
         },
@@ -128706,13 +130459,13 @@
           "key": "hhhl"
         },
         {
-          "label": "Base tightening nicely (17% down to 10% range), quiet for 23 sessions",
+          "label": "Base tightening nicely (16% down to 9% range), quiet for 24 sessions",
           "points": 2.7,
           "max": 6,
           "key": "vcp"
         },
         {
-          "label": "RSI 54 in sweet spot",
+          "label": "RSI 61 in sweet spot",
           "points": 4.0,
           "max": 4,
           "key": "rsi"
@@ -128722,6 +130475,11 @@
           "points": 1.2,
           "max": 8,
           "key": "history"
+        },
+        {
+          "label": "Pattern: Bullish engulfing",
+          "points": 2,
+          "max": 2
         }
       ]
     },
@@ -128863,11 +130621,11 @@
       ]
     },
     "ITCHOTELS": {
-      "date": "2026-12-22",
-      "score": 75,
+      "date": "2026-12-23",
+      "score": 82,
       "breakdown": [
         {
-          "label": "RS Rank 77",
+          "label": "RS Rank 78",
           "points": 8.5,
           "max": 17,
           "key": "rsrank"
@@ -128885,8 +130643,8 @@
           "key": "weekly"
         },
         {
-          "label": "Near 52w high (95%)",
-          "points": 6.6,
+          "label": "At/near new 52w high (95%)",
+          "points": 11.0,
           "max": 11,
           "key": "prox52"
         },
@@ -128909,13 +130667,13 @@
           "key": "hhhl"
         },
         {
-          "label": "Base tightening nicely (18% down to 6% range), quiet for 23 sessions",
+          "label": "Base tightening nicely (18% down to 7% range), quiet for 24 sessions",
           "points": 4.5,
           "max": 6,
           "key": "vcp"
         },
         {
-          "label": "RSI 55 in sweet spot",
+          "label": "RSI 56 in sweet spot",
           "points": 4.0,
           "max": 4,
           "key": "rsi"
@@ -128925,6 +130683,11 @@
           "points": 1.2,
           "max": 8,
           "key": "history"
+        },
+        {
+          "label": "Pattern: Inside bar",
+          "points": 2,
+          "max": 2
         }
       ]
     },
@@ -129071,11 +130834,11 @@
       ]
     },
     "GROWW": {
-      "date": "2026-12-22",
-      "score": 78,
+      "date": "2026-12-23",
+      "score": 86,
       "breakdown": [
         {
-          "label": "RS Rank 91 - market leader",
+          "label": "RS Rank 92 - market leader",
           "points": 17.0,
           "max": 17,
           "key": "rsrank"
@@ -129093,7 +130856,7 @@
           "key": "weekly"
         },
         {
-          "label": "At/near new 52w high (95%)",
+          "label": "At/near new 52w high (98%)",
           "points": 11.0,
           "max": 11,
           "key": "prox52"
@@ -129117,13 +130880,13 @@
           "key": "hhhl"
         },
         {
-          "label": "No real tightening yet",
-          "points": 0.0,
+          "label": "Base tightening nicely (14% down to 7% range), quiet for 32 sessions",
+          "points": 5.4,
           "max": 6,
           "key": "vcp"
         },
         {
-          "label": "RSI 57 in sweet spot",
+          "label": "RSI 62 in sweet spot",
           "points": 4.0,
           "max": 4,
           "key": "rsi"
@@ -129133,6 +130896,11 @@
           "points": 1.2,
           "max": 8,
           "key": "history"
+        },
+        {
+          "label": "Pattern: Bullish engulfing",
+          "points": 2,
+          "max": 2
         }
       ]
     },
@@ -129416,7 +131184,7 @@
       ]
     },
     "BELRISE": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "score": 79,
       "breakdown": [
         {
@@ -129468,7 +131236,7 @@
           "key": "vcp"
         },
         {
-          "label": "RSI 79 outside range",
+          "label": "RSI 81 outside range",
           "points": 0.0,
           "max": 4,
           "key": "rsi"
@@ -138513,6 +140281,11 @@
           "date": "2026-12-22",
           "close": 278.84,
           "changePct": 14.75
+        },
+        {
+          "date": "2026-12-23",
+          "close": 284.75,
+          "changePct": 17.19
         }
       ]
     },
@@ -138548,6 +140321,11 @@
           "date": "2026-12-22",
           "close": 261.2,
           "changePct": -8.66
+        },
+        {
+          "date": "2026-12-23",
+          "close": 272.65,
+          "changePct": -4.65
         }
       ]
     },
@@ -138582,6 +140360,11 @@
           "date": "2026-12-22",
           "close": 273.51,
           "changePct": 1.96
+        },
+        {
+          "date": "2026-12-23",
+          "close": 271.09,
+          "changePct": 1.06
         }
       ]
     },
@@ -138617,6 +140400,11 @@
           "date": "2026-12-22",
           "close": 268.05,
           "changePct": 1.96
+        },
+        {
+          "date": "2026-12-23",
+          "close": 268.45,
+          "changePct": 2.11
         }
       ]
     },
@@ -138653,6 +140441,11 @@
           "date": "2026-12-22",
           "close": 196.5,
           "changePct": -2.59
+        },
+        {
+          "date": "2026-12-23",
+          "close": 197.52,
+          "changePct": -2.09
         }
       ]
     },
@@ -138687,6 +140480,11 @@
           "date": "2026-12-22",
           "close": 198.58,
           "changePct": 1.83
+        },
+        {
+          "date": "2026-12-23",
+          "close": 206.8,
+          "changePct": 6.05
         }
       ]
     },
@@ -138721,6 +140519,11 @@
           "date": "2026-12-22",
           "close": 164.22,
           "changePct": -2.79
+        },
+        {
+          "date": "2026-12-23",
+          "close": 165.6,
+          "changePct": -1.98
         }
       ]
     },
@@ -138756,6 +140559,11 @@
           "date": "2026-12-22",
           "close": 235.39,
           "changePct": -0.62
+        },
+        {
+          "date": "2026-12-23",
+          "close": 242.68,
+          "changePct": 2.46
         }
       ]
     },
@@ -138790,6 +140598,11 @@
           "date": "2026-12-22",
           "close": 142.73,
           "changePct": 1.99
+        },
+        {
+          "date": "2026-12-23",
+          "close": 147.57,
+          "changePct": 5.44
         }
       ]
     },
@@ -138820,6 +140633,11 @@
           "date": "2026-12-22",
           "close": 196.5,
           "changePct": -4.08
+        },
+        {
+          "date": "2026-12-23",
+          "close": 197.52,
+          "changePct": -3.58
         }
       ]
     },
@@ -138849,6 +140667,11 @@
           "date": "2026-12-22",
           "close": 261.2,
           "changePct": -10.55
+        },
+        {
+          "date": "2026-12-23",
+          "close": 272.65,
+          "changePct": -6.63
         }
       ]
     },
@@ -138878,6 +140701,11 @@
           "date": "2026-12-22",
           "close": 273.51,
           "changePct": 2.63
+        },
+        {
+          "date": "2026-12-23",
+          "close": 271.09,
+          "changePct": 1.72
         }
       ]
     },
@@ -138908,6 +140736,11 @@
           "date": "2026-12-22",
           "close": 198.58,
           "changePct": 3.53
+        },
+        {
+          "date": "2026-12-23",
+          "close": 206.8,
+          "changePct": 7.82
         }
       ]
     },
@@ -138937,6 +140770,11 @@
           "date": "2026-12-22",
           "close": 268.05,
           "changePct": 1.61
+        },
+        {
+          "date": "2026-12-23",
+          "close": 268.45,
+          "changePct": 1.76
         }
       ]
     },
@@ -138966,6 +140804,11 @@
           "date": "2026-12-22",
           "close": 164.22,
           "changePct": -2.83
+        },
+        {
+          "date": "2026-12-23",
+          "close": 165.6,
+          "changePct": -2.01
         }
       ]
     },
@@ -138996,6 +140839,11 @@
           "date": "2026-12-22",
           "close": 235.39,
           "changePct": -0.66
+        },
+        {
+          "date": "2026-12-23",
+          "close": 242.68,
+          "changePct": 2.42
         }
       ]
     },
@@ -139026,6 +140874,11 @@
           "date": "2026-12-22",
           "close": 142.73,
           "changePct": 0.8
+        },
+        {
+          "date": "2026-12-23",
+          "close": 147.57,
+          "changePct": 4.22
         }
       ]
     },
@@ -139050,6 +140903,11 @@
           "date": "2026-12-22",
           "close": 277.44,
           "changePct": -4.4
+        },
+        {
+          "date": "2026-12-23",
+          "close": 284.31,
+          "changePct": -2.03
         }
       ]
     },
@@ -139074,6 +140932,11 @@
           "date": "2026-12-22",
           "close": 235.39,
           "changePct": -4.32
+        },
+        {
+          "date": "2026-12-23",
+          "close": 242.68,
+          "changePct": -1.35
         }
       ]
     },
@@ -139098,6 +140961,11 @@
           "date": "2026-12-22",
           "close": 261.2,
           "changePct": -10.5
+        },
+        {
+          "date": "2026-12-23",
+          "close": 272.65,
+          "changePct": -6.58
         }
       ]
     },
@@ -139122,6 +140990,11 @@
           "date": "2026-12-22",
           "close": 268.05,
           "changePct": -0.59
+        },
+        {
+          "date": "2026-12-23",
+          "close": 268.45,
+          "changePct": -0.45
         }
       ]
     },
@@ -139147,6 +141020,11 @@
           "date": "2026-12-22",
           "close": 273.51,
           "changePct": -0.54
+        },
+        {
+          "date": "2026-12-23",
+          "close": 271.09,
+          "changePct": -1.42
         }
       ]
     },
@@ -139172,6 +141050,11 @@
           "date": "2026-12-22",
           "close": 196.5,
           "changePct": -1.13
+        },
+        {
+          "date": "2026-12-23",
+          "close": 197.52,
+          "changePct": -0.62
         }
       ]
     },
@@ -139197,6 +141080,11 @@
           "date": "2026-12-22",
           "close": 164.22,
           "changePct": -1.73
+        },
+        {
+          "date": "2026-12-23",
+          "close": 165.6,
+          "changePct": -0.9
         }
       ]
     },
@@ -139221,6 +141109,11 @@
           "date": "2026-12-22",
           "close": 198.58,
           "changePct": -3.72
+        },
+        {
+          "date": "2026-12-23",
+          "close": 206.8,
+          "changePct": 0.27
         }
       ]
     },
@@ -139245,6 +141138,11 @@
           "date": "2026-12-22",
           "close": 142.73,
           "changePct": -1.33
+        },
+        {
+          "date": "2026-12-23",
+          "close": 147.57,
+          "changePct": 2.02
         }
       ]
     },
@@ -139269,6 +141167,11 @@
           "date": "2026-12-22",
           "close": 278.84,
           "changePct": 15.3
+        },
+        {
+          "date": "2026-12-23",
+          "close": 284.75,
+          "changePct": 17.74
         }
       ]
     },
@@ -139288,6 +141191,11 @@
           "date": "2026-12-22",
           "close": 273.51,
           "changePct": 1.56
+        },
+        {
+          "date": "2026-12-23",
+          "close": 271.09,
+          "changePct": 0.66
         }
       ]
     },
@@ -139307,6 +141215,11 @@
           "date": "2026-12-22",
           "close": 268.05,
           "changePct": -1.31
+        },
+        {
+          "date": "2026-12-23",
+          "close": 268.45,
+          "changePct": -1.16
         }
       ]
     },
@@ -139327,6 +141240,11 @@
           "date": "2026-12-22",
           "close": 196.5,
           "changePct": -1.75
+        },
+        {
+          "date": "2026-12-23",
+          "close": 197.52,
+          "changePct": -1.24
         }
       ]
     },
@@ -139346,6 +141264,11 @@
           "date": "2026-12-22",
           "close": 198.58,
           "changePct": -2.94
+        },
+        {
+          "date": "2026-12-23",
+          "close": 206.8,
+          "changePct": 1.08
         }
       ]
     },
@@ -139366,6 +141289,11 @@
           "date": "2026-12-22",
           "close": 278.84,
           "changePct": 1.36
+        },
+        {
+          "date": "2026-12-23",
+          "close": 284.75,
+          "changePct": 3.51
         }
       ]
     },
@@ -139386,6 +141314,11 @@
           "date": "2026-12-22",
           "close": 235.39,
           "changePct": -2.32
+        },
+        {
+          "date": "2026-12-23",
+          "close": 242.68,
+          "changePct": 0.71
         }
       ]
     },
@@ -139405,6 +141338,11 @@
           "date": "2026-12-22",
           "close": 142.73,
           "changePct": -1.73
+        },
+        {
+          "date": "2026-12-23",
+          "close": 147.57,
+          "changePct": 1.6
         }
       ]
     },
@@ -139419,7 +141357,13 @@
         "volume below 1.5x average"
       ],
       "entryClose": 268.0,
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-23",
+          "close": 268.45,
+          "changePct": 0.17
+        }
+      ]
     },
     {
       "id": "PPLPHARMA-2026-12-22",
@@ -139432,7 +141376,13 @@
         "volume below 1.5x average"
       ],
       "entryClose": 273.0,
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-23",
+          "close": 271.09,
+          "changePct": -0.7
+        }
+      ]
     },
     {
       "id": "BELRISE-2026-12-22",
@@ -139445,7 +141395,13 @@
         "RSI 79 outside 50-70"
       ],
       "entryClose": 278.84,
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-23",
+          "close": 284.75,
+          "changePct": 2.12
+        }
+      ]
     },
     {
       "id": "GROWW-2026-12-22",
@@ -139459,7 +141415,13 @@
         "volume below 1.5x average"
       ],
       "entryClose": 235.5,
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-23",
+          "close": 242.68,
+          "changePct": 3.05
+        }
+      ]
     },
     {
       "id": "URBANCO-2026-12-22",
@@ -139472,7 +141434,13 @@
         "volume below 1.5x average"
       ],
       "entryClose": 198.01,
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-23",
+          "close": 206.8,
+          "changePct": 4.44
+        }
+      ]
     },
     {
       "id": "ITCHOTELS-2026-12-22",
@@ -139486,7 +141454,13 @@
         "volume below 1.5x average"
       ],
       "entryClose": 196.3,
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-23",
+          "close": 197.52,
+          "changePct": 0.62
+        }
+      ]
     },
     {
       "id": "PWL-2026-12-22",
@@ -139500,14 +141474,128 @@
         "volume below 1.5x average"
       ],
       "entryClose": 142.0,
+      "days": [
+        {
+          "date": "2026-12-23",
+          "close": 147.57,
+          "changePct": 3.92
+        }
+      ]
+    },
+    {
+      "id": "PPLPHARMA-2026-12-23",
+      "symbol": "PPLPHARMA",
+      "date": "2026-12-23",
+      "grade": "B",
+      "gradeLabel": "A",
+      "breakoutScore": 89,
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "entryClose": 271.09,
+      "days": []
+    },
+    {
+      "id": "MEESHO-2026-12-23",
+      "symbol": "MEESHO",
+      "date": "2026-12-23",
+      "grade": "B",
+      "gradeLabel": "A",
+      "breakoutScore": 87,
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "entryClose": 269.1,
+      "days": []
+    },
+    {
+      "id": "GROWW-2026-12-23",
+      "symbol": "GROWW",
+      "date": "2026-12-23",
+      "grade": "B",
+      "gradeLabel": "A",
+      "breakoutScore": 86,
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "entryClose": 242.0,
+      "days": []
+    },
+    {
+      "id": "URBANCO-2026-12-23",
+      "symbol": "URBANCO",
+      "date": "2026-12-23",
+      "grade": "B",
+      "gradeLabel": "A",
+      "breakoutScore": 84,
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "entryClose": 206.8,
+      "days": []
+    },
+    {
+      "id": "PWL-2026-12-23",
+      "symbol": "PWL",
+      "date": "2026-12-23",
+      "grade": "B",
+      "gradeLabel": "A",
+      "breakoutScore": 83,
+      "failedFilters": [
+        "volume below 1.5x average"
+      ],
+      "entryClose": 147.36,
+      "days": []
+    },
+    {
+      "id": "ITCHOTELS-2026-12-23",
+      "symbol": "ITCHOTELS",
+      "date": "2026-12-23",
+      "grade": "B",
+      "gradeLabel": "A",
+      "breakoutScore": 82,
+      "failedFilters": [
+        "MACD not bullish or improving",
+        "volume below 1.5x average"
+      ],
+      "entryClose": 197.2,
+      "days": []
+    },
+    {
+      "id": "BELRISE-2026-12-23",
+      "symbol": "BELRISE",
+      "date": "2026-12-23",
+      "grade": "B",
+      "gradeLabel": "B",
+      "breakoutScore": 79,
+      "failedFilters": [
+        "RSI 81 outside 50-70",
+        "volume below 1.5x average"
+      ],
+      "entryClose": 283.0,
+      "days": []
+    },
+    {
+      "id": "WELSPUNLIV-2026-12-23",
+      "symbol": "WELSPUNLIV",
+      "date": "2026-12-23",
+      "grade": "B",
+      "gradeLabel": "B",
+      "breakoutScore": 74,
+      "failedFilters": [
+        "RSI 48 outside 50-70",
+        "MACD not bullish or improving",
+        "volume below 1.5x average"
+      ],
+      "entryClose": 272.65,
       "days": []
     }
   ],
   "lastScan": {
-    "date": "2026-12-22",
-    "mood": "Bearish",
+    "date": "2026-12-23",
+    "mood": "Neutral",
     "quoteTime": "15:29",
-    "dataDate": "2026-12-22",
+    "dataDate": "2026-12-23",
     "nifty": {
       "level": 25562.55,
       "changePts": -166.0,
@@ -139519,67 +141607,67 @@
     "sectorRanking": [
       {
         "sector": "Healthcare",
-        "avgReturn20d": 6.74
+        "avgReturn20d": 6.37
       },
       {
         "sector": "Consumer Services",
-        "avgReturn20d": 2.39
-      },
-      {
-        "sector": "Automobile and Auto Components",
-        "avgReturn20d": 1.75
-      },
-      {
-        "sector": "Capital Goods",
-        "avgReturn20d": 1.57
+        "avgReturn20d": 2.89
       },
       {
         "sector": "Chemicals",
-        "avgReturn20d": 1.2
+        "avgReturn20d": 2.31
       },
       {
-        "sector": "Information Technology",
-        "avgReturn20d": 0.25
+        "sector": "Capital Goods",
+        "avgReturn20d": 2.03
       },
       {
         "sector": "Textiles",
-        "avgReturn20d": -0.1
+        "avgReturn20d": 1.2
+      },
+      {
+        "sector": "Automobile and Auto Components",
+        "avgReturn20d": -0.13
+      },
+      {
+        "sector": "Information Technology",
+        "avgReturn20d": -0.5
       },
       {
         "sector": "Services",
-        "avgReturn20d": -0.38
-      },
-      {
-        "sector": "Fast Moving Consumer Goods",
-        "avgReturn20d": -0.99
+        "avgReturn20d": -0.51
       },
       {
         "sector": "Oil Gas & Consumable Fuels",
-        "avgReturn20d": -2.11
+        "avgReturn20d": -1.4
       },
       {
         "sector": "Construction",
-        "avgReturn20d": -2.5
+        "avgReturn20d": -1.7
       },
       {
         "sector": "Realty",
-        "avgReturn20d": -2.77
+        "avgReturn20d": -2.05
       },
       {
-        "sector": "Power",
-        "avgReturn20d": -4.17
-      },
-      {
-        "sector": "Financial Services",
-        "avgReturn20d": -4.51
-      },
-      {
-        "sector": "Consumer Durables",
-        "avgReturn20d": -4.54
+        "sector": "Fast Moving Consumer Goods",
+        "avgReturn20d": -2.63
       },
       {
         "sector": "Metals & Mining",
-        "avgReturn20d": -5.0
+        "avgReturn20d": -3.08
+      },
+      {
+        "sector": "Power",
+        "avgReturn20d": -3.46
+      },
+      {
+        "sector": "Financial Services",
+        "avgReturn20d": -4.47
+      },
+      {
+        "sector": "Consumer Durables",
+        "avgReturn20d": -5.17
       },
       {
         "sector": "",
@@ -139587,19 +141675,19 @@
       },
       {
         "sector": "Telecommunication",
-        "avgReturn20d": -8.23
+        "avgReturn20d": -6.85
       },
       {
         "sector": "Construction Materials",
-        "avgReturn20d": -10.89
+        "avgReturn20d": -11.39
       }
     ],
     "nextFoExpiry": "2026-12-31",
     "aiTokens": null,
     "passed": 0,
-    "shown": 7,
+    "shown": 8,
     "topSector": "Healthcare",
     "weakSector": "Construction Materials",
-    "at": "2026-12-22T19:54:18"
+    "at": "2026-12-23T19:34:49"
   }
 }
